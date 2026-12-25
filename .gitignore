@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.streamlit/secrets.toml
+.vscode/
+*.log
+dashboard_code.zip
+dataset/*backup*.csv
+dashboard/app_backup.py
+dashboard/app_before_jan_forecast_backup.py
+dashboard/extend_dataset_to_dec2026.py
